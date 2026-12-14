@@ -1,0 +1,12 @@
+.DS_Store
+*.app/
+*.dSYM/
+.build/
+DerivedData/
+xcuserdata/
+*.mov
+*.mp4
+/Periapsis*.png
+/smoke*.png
+/smoke-status.txt
+*.ppm
